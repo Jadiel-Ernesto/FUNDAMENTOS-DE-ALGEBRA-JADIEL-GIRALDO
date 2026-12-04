@@ -4,7 +4,7 @@
 
 ### 1)
 
-$$
+```math
 \begin{bmatrix}
 -6 \\
 -2 \\
@@ -32,11 +32,11 @@ $$
 -5 \\
 0
 \end{bmatrix}
-$$
+```
 
 ### 2)
 
-$$
+```math
 \begin{bmatrix}
 -1 & 3 \\
 -6 & -1
@@ -68,11 +68,11 @@ $$
 -8 & -5 \\
 0 & 1
 \end{bmatrix}
-$$
+```
 
 ### 3)
 
-$$
+```math
 \begin{bmatrix}
 -4 & 6 & -3 & 5
 \end{bmatrix}
@@ -88,11 +88,11 @@ $$
 \begin{bmatrix}
 4 & 15 & 7 & -3
 \end{bmatrix}
-$$
+```
 
 ### 4)
 
-$$
+```math
 \begin{bmatrix}
 0 & 0
 \end{bmatrix}
@@ -108,11 +108,11 @@ $$
 \begin{bmatrix}
 -9 & -7
 \end{bmatrix}
-$$
+```
 
 ### 5)
 
-$$
+```math
 -3 \cdot
 \left(
 -2
@@ -129,11 +129,11 @@ $$
 \begin{bmatrix}
 -30 & 12 & 12 & -30
 \end{bmatrix}
-$$
+```
 
 ### 6)
 
-$$
+```math
 5 \cdot
 \left(
 -4
@@ -150,11 +150,11 @@ $$
 \begin{bmatrix}
 -40 & 40 & 0
 \end{bmatrix}
-$$
+```
 
 ### 7)
 
-$$
+```math
 5 \cdot
 \left(
 2
@@ -177,11 +177,11 @@ $$
 -10 & -50 \\
 -10 & -50
 \end{bmatrix}
-$$
+```
 
 ### 8)
 
-$$
+```math
 -3 \cdot
 \left(
 3
@@ -201,13 +201,13 @@ $$
 -54 \\
 9
 \end{bmatrix}
-$$
+```
 
 ### 9)
 
 Primero resolvemos el producto dentro del paréntesis:
 
-$$
+```math
 \begin{bmatrix}
 4 & 0 \\
 2 & 1
@@ -222,11 +222,11 @@ $$
 -8 & 4 & 8 & -12 \\
 0 & 0 & 7 & -4
 \end{bmatrix}
-$$
+```
 
 Luego multiplicamos por la matriz izquierda:
 
-$$
+```math
 \begin{bmatrix}
 0 & 5 \\
 2 & -4
@@ -241,13 +241,13 @@ $$
 0 & 0 & 35 & -20 \\
 -16 & 8 & -12 & -8
 \end{bmatrix}
-$$
+```
 
 ### 10)
 
 Primero resolvemos el producto dentro del paréntesis:
 
-$$
+```math
 \begin{bmatrix}
 4 & 2 \\
 2 & -5
@@ -262,11 +262,11 @@ $$
 -2 & 16 \\
 -7 & -4
 \end{bmatrix}
-$$
+```
 
 Luego multiplicamos por la matriz izquierda:
 
-$$
+```math
 \begin{bmatrix}
 1 & 2 \\
 3 & -4 \\
@@ -283,13 +283,13 @@ $$
 22 & 64 \\
 24 & 48
 \end{bmatrix}
-$$
+```
 
 ### 11)
 
 Primero resolvemos el producto dentro del paréntesis:
 
-$$
+```math
 \begin{bmatrix}
 3 & 1 \\
 4 & -1 \\
@@ -308,11 +308,11 @@ $$
 3 & -1 \\
 1 & -2
 \end{bmatrix}
-$$
+```
 
 Luego multiplicamos por la matriz izquierda:
 
-$$
+```math
 \begin{bmatrix}
 5 & -2 & 5 & 6 \\
 1 & -5 & 6 & 4
@@ -329,13 +329,13 @@ $$
 14 & -10 \\
 16 & -31
 \end{bmatrix}
-$$
+```
 
 ### 12)
 
 Primero resolvemos el producto dentro del paréntesis:
 
-$$
+```math
 \begin{bmatrix}
 -3 & -1 & -2 & 3 \\
 -1 & -4 & -3 & 5
@@ -352,11 +352,11 @@ $$
 -11 & -2 \\
 -4 & 10
 \end{bmatrix}
-$$
+```
 
 Luego multiplicamos por la matriz izquierda:
 
-$$
+```math
 \begin{bmatrix}
 0 & -4 \\
 1 & -4 \\
@@ -375,4 +375,4 @@ $$
 -9 & 52 \\
 17 & 46
 \end{bmatrix}
-$$
+```
